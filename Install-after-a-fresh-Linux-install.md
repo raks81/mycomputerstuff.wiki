@@ -1,8 +1,21 @@
 ##TODO after a fresh Linux install
 
-    sudo apt-get install git subversion maven2 terminator 
+1. ln -s /path/to/.mozilla .mozilla
+1. Install these:
+
+    sudo apt-get install git subversion maven2 terminator wine 
+
+1. Install Crossover
+    
+    `wget http://crossover.codeweavers.com/redirect/crossover.deb`
+
+    `sudo dpkg --add-architecture i386`
+
+    `sudo apt-get update`
+
+    `sudo gdebi crossover.deb`
+
+1. [Test WebEx](https://cisco.webex.com)
 
 
-###Test WebEx
-[Click here](https://cisco.webex.com)
 
