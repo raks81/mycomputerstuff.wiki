@@ -13,7 +13,9 @@
 
     `sudo apt-get update`
 
-    `sudo gdebi crossover.deb`
+    `sudo dpkg -i crossover.deb`
+
+    `ln -s /path/to/.cxoffice .cxoffice`
 
 1. [Test WebEx](https://cisco.webex.com)
 
