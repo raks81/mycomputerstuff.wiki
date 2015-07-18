@@ -3,7 +3,7 @@
 1. ln -s /path/to/.mozilla .mozilla
 1. Install these:
 
-    `sudo apt-get install git subversion maven2 terminator wine vpnc vim`
+    `sudo apt-get install git subversion maven2 terminator wine vpnc vim ruby-full`
 
 1. Install Crossover
     
@@ -16,6 +16,10 @@
     `sudo dpkg -i crossover.deb`
 
     `ln -s /path/to/.cxoffice .cxoffice`
+
+1. Install ```rhc``` client:
+    
+     `sudo gem install rhc`
 
 1. [Test WebEx](https://cisco.webex.com)
 
