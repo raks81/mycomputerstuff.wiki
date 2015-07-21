@@ -23,5 +23,8 @@
 
 1. [Test WebEx](https://cisco.webex.com)
 
+1. Unity Indicators
+
+    `sudo apt-get install indicator-multiload`
 
 
