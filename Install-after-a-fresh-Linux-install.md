@@ -3,7 +3,10 @@
 1. ln -s /path/to/.mozilla .mozilla
 1. Install these:
 
-    `sudo apt-get install git subversion maven2 terminator wine vpnc vim ruby-full gnome-do gnome-do-plugins pidgin openjdk-7-jdk icedtea-7-plugin`
+    `sudo apt-get install git subversion maven2 terminator wine vpnc vim ruby-full gnome-do gnome-do-plugins pidgin openjdk-7-jdk icedtea-7-plugin
+     sudo gem install rhc`
+
+
 
 1. Install Crossover
     
@@ -26,5 +29,8 @@
 1. Unity Indicators
 
     `sudo apt-get install indicator-multiload`
+1. Copy vpnc config files
+
+    `sudo cp /media/pathto/etc/vpnc/*.conf /etc/vpnc/`
 
 
