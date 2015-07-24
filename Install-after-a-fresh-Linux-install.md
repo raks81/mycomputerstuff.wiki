@@ -3,7 +3,7 @@
 1. ln -s /path/to/.mozilla .mozilla
 1. Install these:
 
-    `sudo apt-get install git subversion maven2 terminator wine vpnc vim ruby-full`
+    `sudo apt-get install git subversion maven2 terminator wine vpnc vim ruby-full gnome-do gnome-do-plugins pidgin`
 
 1. Install Crossover
     
