@@ -3,13 +3,15 @@
 1. ln -s /path/to/.mozilla .mozilla
 1. Install these:
 
-    `wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add - 
-     sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'
-     sudo apt-get update
-     sudo apt-get install git subversion maven2 terminator wine vpnc vim ruby-full gnome-do gnome-do-plugins pidgin openjdk-7-jdk icedtea-7-plugin flashplugin-installer google-chrome-stable
-     sudo gem install rhc`
+    ```wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add - ```
 
+    ```sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'```
 
+    ```sudo apt-get update```
+
+    ```sudo apt-get install git subversion maven2 terminator wine vpnc vim ruby-full gnome-do gnome-do-plugins pidgin openjdk-7-jdk icedtea-7-plugin flashplugin-installer google-chrome-stable```
+
+    ```sudo gem install rhc```
 
 1. Install Crossover
     
