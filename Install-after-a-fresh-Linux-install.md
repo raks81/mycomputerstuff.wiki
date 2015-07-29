@@ -9,7 +9,7 @@
 
     ```sudo apt-get update```
 
-    ```sudo apt-get install git subversion maven2 terminator wine vpnc vim ruby-full gnome-do gnome-do-plugins pidgin openjdk-7-jdk icedtea-7-plugin flashplugin-installer google-chrome-stable```
+    ```sudo apt-get install git subversion maven2 terminator wine vpnc vim ruby-full gnome-do gnome-do-plugins pidgin openjdk-7-jdk icedtea-7-plugin flashplugin-installer google-chrome-stable xmlstarlet curl```
 
     ```sudo gem install rhc```
 
